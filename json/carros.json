@@ -1,0 +1,72 @@
+[
+    {
+        "Marca": "Renault",
+        "Modelo": "Clio",
+        "Preco": 22000,
+        "nPortas": 5,
+        "Cor": "Branco"
+    },
+    {
+        "Marca": "Peugeot",
+        "Modelo": "208",
+        "Preco": 24000,
+        "nPortas": 5,
+        "Cor": "Preto"
+    },
+    {
+        "Marca": "Volkswagen",
+        "Modelo": "Golf",
+        "Preco": 33000,
+        "nPortas": 5,
+        "Cor": "Cinzento"
+    },
+    {
+        "Marca": "BMW",
+        "Modelo": "S\u00e9rie 3",
+        "Preco": 52000,
+        "nPortas": 4,
+        "Cor": "Azul"
+    },
+    {
+        "Marca": "Mercedes-Benz",
+        "Modelo": "Classe A",
+        "Preco": 39000,
+        "nPortas": 5,
+        "Cor": "Prateado"
+    },
+    {
+        "Marca": "Toyota",
+        "Modelo": "Yaris",
+        "Preco": 26000,
+        "nPortas": 5,
+        "Cor": "Vermelho"
+    },
+    {
+        "Marca": "Tesla",
+        "Modelo": "Model 3",
+        "Preco": 40000,
+        "nPortas": 4,
+        "Cor": "Branco"
+    },
+    {
+        "Marca": "Fiat",
+        "Modelo": "500",
+        "Preco": 20000,
+        "nPortas": 3,
+        "Cor": "Amarelo"
+    },
+    {
+        "Marca": "Hyundai",
+        "Modelo": "Tucson",
+        "Preco": 37000,
+        "nPortas": 5,
+        "Cor": "Verde"
+    },
+    {
+        "Marca": "Dacia",
+        "Modelo": "Sandero",
+        "Preco": 17000,
+        "nPortas": 5,
+        "Cor": "Laranja"
+    }
+]

@@ -1,0 +1,12 @@
+lista = [2, 3.75, 0.04, 59.34, 6, 7, 7.777]
+lista_inteiros = [nr for nr in lista if nr % 1 == 0]
+print(lista_inteiros)
+
+lista_div7 = [nr for nr in range(1, 1001) if nr % 7 == 0]
+print(lista_div7)
+lista_3 = [nr for nr in range(1,1001) if "3" in str(nr)]
+print(lista_3)
+list_a = list(range(1, 5)) 
+list_b = list(range(2, 6))
+lista_igual = [i for i in list_a if i in list_b]
+print(lista_igual)

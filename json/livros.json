@@ -1,0 +1,79 @@
+[
+    {
+        "titulo": "1984",
+        "autor": "George Orwell",
+        "ano": 1949,
+        "preco": 12.5,
+        "categoria": "Distopia"
+    },
+    {
+        "titulo": "O Principezinho",
+        "autor": "Antoine de Saint-Exup\u00e9ry",
+        "ano": 1943,
+        "preco": 10.9,
+        "categoria": "Literatura"
+    },
+    {
+        "titulo": "Os Maias",
+        "autor": "E\u00e7a de Queir\u00f3s",
+        "ano": 1888,
+        "preco": 14.5,
+        "categoria": "Romance"
+    },
+    {
+        "titulo": "Harry Potter e a Pedra Filosofal",
+        "autor": "J. K. Rowling",
+        "ano": 1997,
+        "preco": 16.9,
+        "categoria": "Fantasia"
+    },
+    {
+        "titulo": "A Metamorfose",
+        "autor": "Franz Kafka",
+        "ano": 1915,
+        "preco": 9.9,
+        "categoria": "Fic\u00e7\u00e3o"
+    },
+    {
+        "titulo": "O Alquimista",
+        "autor": "Paulo Coelho",
+        "ano": 1988,
+        "preco": 13.9,
+        "categoria": "Romance"
+    },
+    {
+        "titulo": "Ensaio Sobre a Cegueira",
+        "autor": "Jos\u00e9 Saramago",
+        "ano": 1995,
+        "preco": 15.9,
+        "categoria": "Fic\u00e7\u00e3o"
+    },
+    {
+        "titulo": "O Senhor dos An\u00e9is: A Irmandade do Anel",
+        "autor": "J. R. R. Tolkien",
+        "ano": 1954,
+        "preco": 18.5,
+        "categoria": "Fantasia"
+    },
+    {
+        "titulo": "Crime e Castigo",
+        "autor": "Fi\u00f3dor Dostoi\u00e9vski",
+        "ano": 1866,
+        "preco": 14.9,
+        "categoria": "Romance"
+    },
+    {
+        "titulo": "Sapiens: Hist\u00f3ria Breve da Humanidade",
+        "autor": "Yuval Noah Harari",
+        "ano": 2011,
+        "preco": 19.9,
+        "categoria": "Hist\u00f3ria"
+    },
+    {
+        "titulo": "Bruv",
+        "autor": "Keke",
+        "ano": 6969,
+        "preco": 69.69,
+        "categoria": "ye"
+    }
+]
